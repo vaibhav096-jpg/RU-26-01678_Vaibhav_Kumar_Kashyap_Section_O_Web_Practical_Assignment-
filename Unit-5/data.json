@@ -1,0 +1,26 @@
+
+{
+    "name": "Vaibhav Kashyap",
+
+    "about": "Hello! My name is Vaibhav Kashyap. I am a B.Tech Computer Science student interested in programming, web development and learning new technologies.",
+
+    "education": [
+        "Class 10th",
+        "Class 12th - PCM",
+        "B.Tech - Computer Science Engineering"
+    ],
+
+    "skills": [
+        "HTML",
+        "CSS",
+        "Python",
+        "JavaScript",
+        "Basic Programming"
+    ],
+
+    "contact": {
+        "email": "your-email@example.com",
+        "phone": "Your Phone Number",
+        "location": "India"
+    }
+}
