@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event Registration</title>
+</head>
+<body>
+
+    <h1>College Event Registration Form</h1>
+
+    <p>
+        Welcome to our Annual College Fest 2026!
+        Register yourself to participate in various
+        exciting events and activities.
+    </p>
+
+    <h2>Participant Registration</h2>
+
+    <form>
+
+        <label for="name">Participant Name:</label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your name" required>
+        <br><br>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email" required>
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone"
+               placeholder="Enter phone number"
+               pattern="[0-9]{10}" required>
+        <br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+        <br><br>
+
+        <label for="category">Select Event Category:</label>
+        <select id="category" name="category" required>
+            <option value="">Select Category</option>
+            <option value="technical">Technical Event</option>
+            <option value="cultural">Cultural Event</option>
+            <option value="sports">Sports Event</option>
+            <option value="quiz">Quiz Competition</option>
+        </select>
+        <br><br>
+
+        <input type="checkbox" id="terms"
+               name="terms" required>
+        <label for="terms">
+            I accept the Terms and Conditions.
+        </label>
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
